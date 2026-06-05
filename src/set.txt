@@ -1,0 +1,175 @@
+table的编辑权限
+双击的时候支持编辑 标题(实例) 标题支持双击进入编辑模式
+先调用这个接口判断是否有权限编辑
+resources/v1/collabServices/attributes/op/read?tenant=OnPremise
+对象属性 标题 获取这个值PLMEntity.V_Name，如果readOnly 是true，就提示当前列名不可编辑
+标题的请求参数
+{
+    "lIds": [],
+    "relIDs": [],
+    "busIDs": [
+        "D5D205296E1600006A0D6B520000B722"
+    ],
+    "plmparameters": "false",
+    "attributes": "true",
+    "navigateToMain": "false",
+    "readonly": "true",
+    "debug_properties": ""
+}
+标题(实例)的请求参数
+标题(实例)的传参 PLMInstance.PLM_ExternalID 如果readOnly 是true，就提示当前列名不可编辑
+{
+    "lIds": [],
+    "relIDs": [
+        "D5D205296E1600006A0D703D00005753" 
+    ],
+    "busIDs": [],
+    "plmparameters": "false",
+    "attributes": "true",
+    "navigateToMain": "false",
+    "readonly": "true",
+    "debug_properties": ""
+}
+
+响应结果；
+{
+    "options": {
+        "showSections": true,
+        "maxMultiSelectionLimit": "20",
+        "autoExpand": false
+    },
+    "metrics": {},
+    "results": [
+        {
+            "type_icon_url": "",
+            "computed": {
+                "label": {
+                    "path": "PLMEntity.V_Name",
+                    "selectable": "attribute[PLMEntity.V_Name]",
+                    "name": "V_Name",
+                    "value": [
+                        "物理产品00002189ddddd"
+                    ]
+                }
+            },
+            "data": [
+                {
+                    "path": "PLMEntity.PLM_ExternalID",
+                    "visible": true,
+                    "nls": "名称",
+                    "selectable": "attribute[PLMEntity.PLM_ExternalID]",
+                    "name": "PLM_ExternalID",
+                    "readOnly": true,
+                    "type": "string",
+                    "value": [
+                        "prd-43709429-00002189"
+                    ],
+                    "UIPosition": 3,
+                    "keepformat": false
+                },
+                {
+                    "path": "VPMReference.V_IsManufacturable",
+                    "visible": true,
+                    "nls": "可制造/可采购",
+                    "maxlength": 0,
+                    "selectable": "attribute[VPMReference.V_IsManufacturable]",
+                    "name": "V_IsManufacturable",
+                    "readOnly": false,
+                    "type": "boolean",
+                    "value": [
+                        "TRUE"
+                    ],
+                    "UIPosition": 17,
+                    "keepformat": false
+                },
+                {
+                    "path": "PLMReference.V_versionComment",
+                    "visible": true,
+                    "nls": "修订版备注",
+                    "maxlength": 256,
+                    "selectable": "attribute[PLMReference.V_versionComment]",
+                    "multiline": true,
+                    "name": "V_versionComment",
+                    "readOnly": false,
+                    "type": "string",
+                    "UIPosition": 5,
+                    "keepformat": false
+                },
+                {
+                    "path": "PLMEntity.V_description",
+                    "visible": true,
+                    "nls": "说明",
+                    "maxlength": 256,
+                    "selectable": "attribute[PLMEntity.V_description]",
+                    "multiline": true,
+                    "name": "V_description",
+                    "readOnly": false,
+                    "type": "string",
+                    "UIPosition": 6,
+                    "keepformat": false
+                },
+                {
+                    "path": "PLMEntity.V_Name",
+                    "visible": true,
+                    "nls": "标题",
+                    "maxlength": 100,
+                    "selectable": "attribute[PLMEntity.V_Name]",
+                    "name": "V_Name",
+                    "readOnly": false,
+                    "type": "string",
+                    "value": [
+                        "物理产品00002189ddddd"
+                    ],
+                    "mandatory": true,
+                    "UIPosition": 2,
+                    "keepformat": false
+                },
+                {
+                    "path": "PLMReference.V_fromExternalID",
+                    "visible": true,
+                    "nls": "创建来源",
+                    "selectable": "attribute[PLMReference.V_fromExternalID]",
+                    "name": "V_fromExternalID",
+                    "readOnly": true,
+                    "type": "string",
+                    "UIPosition": 8,
+                    "keepformat": false
+                },
+                {
+                    "path": "LPAbstractReference.V_Scale",
+                    "visible": true,
+                    "nls": "设计范围",
+                    "selectable": "attribute[LPAbstractReference.V_Scale]",
+                    "name": "V_Scale",
+                    "range": [
+                        "1",
+                        "2",
+                        "3",
+                        "4",
+                        "5",
+                        "6"
+                    ],
+                    "readOnly": true,
+                    "rangeNLS": [
+                        "Normal Range",
+                        "Large Range",
+                        "Extra Large Range",
+                        "Small Range",
+                        "Extra Small Range",
+                        "Nanometric Range"
+                    ],
+                    "type": "integer",
+                    "value": [
+                        "Normal Range"
+                    ],
+                    "UIPosition": 9,
+                    "keepformat": false
+                }
+            ],
+            "physicalID": "D5D205296E1600006A0D6B520000B722",
+            "basicData": [
+                {
+                    "nls": "合作区",
+                    "selectable": "project",
+                    "name": "project",
+           
